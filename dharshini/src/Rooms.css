@@ -1,0 +1,95 @@
+.rooms-page {
+  padding: 30px 50px;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+.rooms-page h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e0e0e0;
+  color: #222;
+}
+
+.rooms-page h2 {
+  font-size: 22px;
+  margin: 35px 0 20px 0;
+  color: #333;
+  font-weight: 500;
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.room-card {
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.room-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.room-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.room-info {
+  padding: 16px;
+}
+
+.room-info h3 {
+  font-size: 16px;
+  margin: 0 0 8px 0;
+  color: #222;
+  font-weight: 500;
+}
+
+.room-info p {
+  font-size: 15px;
+  margin: 0 0 12px 0;
+  color: #444;
+}
+
+.book-btn {
+  background: #d81b60;
+  color: white;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 3px;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.book-btn:hover {
+  background: #c2185b;
+}
+
+@media (max-width: 900px) {
+  .rooms-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .rooms-page {
+    padding: 20px 15px;
+  }
+  .rooms-grid {
+    grid-template-columns: 1fr;
+  }
+}

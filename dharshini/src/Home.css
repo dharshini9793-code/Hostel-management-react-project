@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+.home-page {
+  width: 100%;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: white;
+  box-shadow:black;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  font-size: 30px;
+  color:palevioletred;
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color:black;
+  font-size: 16px;
+}
+ */
+
+.login-btn {
+  background: palevioletred;
+  color: white !important;
+  padding: 8px 20px;
+  border-radius: 5px;
+}
+
+.login-btn:hover {
+  background: #e02656;
+}
+
+.hero-section img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+.bottom-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+  background: white;
+  gap: 30px;
+}
+
+/* .reviews, .contact {
+  flex:5;
+} */
+
+.reviews h2, .contact h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.review-card {
+  display: flex;
+  gap: 15px;
+  background: #2a1b3d;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.review-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.review-card h4 {
+  margin-bottom: 5px;
+}
+
+.review-card span {
+  color: yellow;
+}
+
+.contact p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+  .nav-links {
+    gap: 15px;
+  }
+  .bottom-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+}
