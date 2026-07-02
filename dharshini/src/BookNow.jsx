@@ -1,5 +1,5 @@
 import React from 'react'
-import { useNavigate } from "react-router-dom";  // 1. ADD THIS
+import { useNavigate } from "react-router-dom"; 
 import "./BookNow.css";
 
 function BookNow() {

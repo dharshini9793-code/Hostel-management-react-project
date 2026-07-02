@@ -1,24 +1,12 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
 
-body {
-  font-family: Arial, sans-serif;
-  background: white;
-}
-
-.home-page {
-  width: 100%;
-}
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 50px;
+  padding: 15px 40px;
   background: white;
-  box-shadow:black;
+  box-shadow: pink
+  ;
 }
 
 .logo {
@@ -26,70 +14,121 @@ body {
   align-items: center;
   gap: 10px;
 }
-
-.logo-icon {
-  font-size: 30px;
-  color:palevioletred;
+.logo-icon{
+  color: rgb(236, 143, 159);
 }
 
 .logo h1 {
-  font-size: 24px;
-  font-weight: 600;
+  font-size: 22px;
+  margin: 0;
 }
 
 .nav-links {
   display: flex;
+  gap: 15px; /* This adds space between links */
   align-items: center;
-  gap: 30px;
 }
 
 .nav-links a {
   text-decoration: none;
-  color:black;
-  font-size: 16px;
+  color: palevioletred;
+  font-weight: 500;
 }
- */
 
 .login-btn {
-  background: palevioletred;
-  color: white !important;
+  background: pink;
+  color: white!important;
   padding: 8px 20px;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
-.login-btn:hover {
-  background: #e02656;
+
+.hero-section {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
 }
 
 .hero-section img {
   width: 100%;
-  height: 500px;
-  object-fit: cover;
+  height: 100%;
+  object-fit: cover; 
 }
+
 .bottom-section {
   display: flex;
-  justify-content: space-between;
-  padding: 50px;
-  background: white;
-  gap: 30px;
+  padding: 40px;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-/* .reviews, .contact {
-  flex:5;
-} */
+.reviews {
+  flex: 2;
+}
 
-.reviews h2, .contact h2 {
-  font-size: 28px;
+.contact {
+  flex: 1;
+}
+
+.reviews-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   margin-bottom: 20px;
+}
+
+.add-review-btn {
+  background: palevioletred;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.review-form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.review-form input,.review-form textarea,.review-form select {
+  padding: 10px;
+  border: 1px solid white;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.submit-review-btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: auto;
 }
 
 .review-card {
   display: flex;
   gap: 15px;
-  background: #2a1b3d;
+  background: palevioletred;
   color: white;
-  padding: 20px;
-  border-radius: 10px;
+  padding: 15px;
+  border-radius: 8px;
   margin-bottom: 15px;
 }
 
@@ -99,28 +138,76 @@ body {
   border-radius: 50%;
 }
 
-.review-card h4 {
+.review-card>div {
+  flex: 1;
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
   margin-bottom: 5px;
 }
 
-.review-card span {
+.review-top h4 {
+  margin: 0;
+}
+
+.review-date {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.review-card p {
+  margin: 5px 0;
+}
+
+.review-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.rating {
   color: yellow;
 }
 
-.contact p {
-  margin-bottom: 10px;
-  line-height: 1.6;
+.like-btn {
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
 }
 
-@media (max-width: 768px) {
-  .navbar {
-    padding: 15px 20px;
-  }
-  .nav-links {
-    gap: 15px;
-  }
-  .bottom-section {
-    flex-direction: column;
-    padding: 20px;
-  }
+.like-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+.review-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.delete-btn:hover {
+  background: red;
+}
+
+.review-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
 }

@@ -1,0 +1,12 @@
+/* Admin login - make it grey to look different */
+.admin-box {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+}
+
+.admin-box h2 {
+  color: #ecf0f1;
+}
+
+.admin-box .subtitle {
+  color: #bdc3c7;
+}

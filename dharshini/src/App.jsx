@@ -8,6 +8,9 @@ import Rooms from "./Rooms";
 import BookNow from "./BookNow";
 import Booked from "./Booked";
 import Home from "./Home";
+import Enquiry from "./Enquiry";
+import AdminLogin from "./AdminLogin";
+import AdminDashBoard from "./AdminDashBoard";
 import "./Home.css";
 import "./Login.css";
 import "./Rooms.css";
@@ -16,6 +19,9 @@ import "./Contact.css";
 import "./Signup.css";
 import "./BookNow.css";
 import "./Booked.css";
+import "./Enquiry.css";
+import "./AdminLogin.css";
+import "./AdminDashBoard.css";
 function App() {
   return (
     <BrowserRouter>
@@ -28,7 +34,11 @@ function App() {
         <Route path="/BookNow" element={<BookNow />} />
         <Route path="/Login" element={<Login />} />
         <Route path="/Booked" element={<Booked />} />
-         <Route path="/Home" element={<Home />} />
+        <Route path="/Home" element={<Home />} />
+        <Route path="/Enquiry" element={<Enquiry />} />
+       <Route path="/AdminLogin" element={<AdminLogin />} />
+       <Route path="/AdminDashBoard" element={<AdminDashBoard />} />
+
       </Routes>
     </BrowserRouter>
   );
